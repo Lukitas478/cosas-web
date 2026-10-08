@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Portal de autoridades de mesa</title>
+    <link rel='stylesheet' type='text/css' media='screen' href='style.css'>
+    <script src="scritp.js" defer></script>
+    
+</head>
+<body>
+    <header id="EncabezadoPortal">
+        <h1>Portal de inscripciones</h1>
+        <button id="boton_admin">administrador/postulante</button>
+    </header>
+    
+    <div class="contenedor">
+        <article>
+            <button id="boton_postularse">Registrarse como postulante</button>
+        </article>
+        <article>
+            <form id="formulario_postulante" class="formulario-oculto">
+                <h2>Formulario de Inscripción</h2>
+                <div class="campo">
+                    <label for="distrito">Distrito Electoral:</label>
+                    <select id="distrito" name="distrito" required>
+                        <option value="">Seleccione un distrito...</option>
+                        <option value="buenos_aires">Buenos Aires</option>
+                        <option value="caba">Ciudad Autónoma de Buenos Aires</option>
+                        <option value="cordoba">Córdoba</option>
+                        <option value="santa_fe">Santa Fe</option>
+                        <option value="mendoza">Mendoza</option>
+                        <!-- puse estas como ejemplo pero no se cuales quedaran al final-->
+                    </select>
+                </div>
+
+                <!--datos personales!-->
+                <div class="campo">
+                    <label for="nombre_apellido">Nombre y Apellido:</label>
+                    <input type="text" id="nombre_apellido" name="nombre_apellido" required>
+                </div>
+
+                <div class="campo">
+                    <label for="dni">DNI:</label>
+                    <input type="number" id="dni" name="dni" required>
+                </div>
+
+                <div class="campo">
+                    <label for="fecha_nacimiento">Fecha de Nacimiento:</label>
+                    <input type="date" id="fecha_nacimiento" name="fecha_nacimiento" required>
+                </div>
+
+                <div class="campo">
+                    <label for="direccion">Dirección Actual:</label>
+                    <input type="text" id="direccion" name="direccion" required>
+                </div>
+
+                <div class="campo">
+                    <label for="telefono">Teléfono:</label>
+                    <input type="tel" id="telefono" name="telefono" required>
+                </div>
+
+                <div class="campo">
+                    <label for="email">Correo Electrónico:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <!-- Antecedentes / Preguntas de control -->
+                <div class="campo-checkbox">
+                    <label>
+                        <input type="checkbox" id="fue_autoridad" name="fue_autoridad">
+                        ¿Fue autoridad de mesa previamente?
+                    </label>
+                </div>
+
+                <div class="campo-checkbox">
+                    <label>
+                        <input type="checkbox" id="cumplio_capacitacion" name="cumplio_capacitacion">
+                        ¿Cumplió la capacitación?
+                    </label>
+                </div>
+
+                <div class="campo-checkbox">
+                    <label>
+                        <input type="checkbox" id="es_afiliado" name="es_afiliado">
+                        ¿Está afiliado a alguna agrupación o partido político?
+                    </label>
+                </div>
+
+                <!-- detallar partido -->
+                <div class="campo" id="campo_partido" style="display: none;">
+                    <label for="partido">Detalle el partido político:</label>
+                    <input type="text" id="partido" name="partido">
+                </div>
+
+                <div class="campo-checkbox">
+                    <label>
+                        <input type="checkbox" id="interes_charlas" name="interes_charlas">
+                        Deseo participar en charlas de orientación brindadas por la organización
+                    </label>
+                </div>
+
+                <button type="submit" id="boton_enviar">Enviar Postulación</button>
+            </form>
+        </article>
+    </div>
+    
+    
+    
+</body>
+</html>
