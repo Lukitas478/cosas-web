@@ -46,7 +46,7 @@
 
 .section--bg-textura {
     background-image: linear-gradient(var(--overlay-textura), var(--overlay-textura)),
-                      url('/d-cora/fotos/perfYcora_angulo.jpeg');
+                      url('../../fotos/perfYcora_angulo.jpeg');
     background-size: cover;
     background-position: center;
 }
