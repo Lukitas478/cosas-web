@@ -24,7 +24,7 @@
 
 .section--bg-hero {
     background-image: linear-gradient(var(--overlay-hero), var(--overlay-hero)),
-                      url('./fotos/perfuminaYcorazon.jpeg');
+                      url('../../fotos/perfuminaYcorazon.jpeg');
     background-size: cover;
     background-position: center;
     background-attachment: scroll; /* Cambiado a scroll para evitar saltos en Chrome móvil */
