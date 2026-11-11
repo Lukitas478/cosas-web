@@ -1,0 +1,26 @@
+:root {
+    /* Paleta de Colores (Extraída de tu referencia de Canva) */
+    --color-earth-primary: #7B5E53;    /* Marrón cálido principal (fondo sección productos) */
+    --color-earth-dark: #5C4338;       /* Marrón cacao profundo para títulos y acentos */
+    --color-earth-muted: #8E7368;      /* Tono medio para subtítulos y bordes suaves */
+    --color-cream-bg: #F4EFEA;         /* Crema cálido para secciones claras */
+    --color-cream-light: #FAF8F5;      /* Blanco roto para textos sobre fondo oscuro */
+    --color-white: #FFFFFF;
+
+    /* Tipografías */
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Montserrat', sans-serif;
+
+    /* Espaciados y Dimensiones */
+    --container-max-width: 1200px;
+    --header-height: 80px;
+    --spacing-sm: 1rem;
+    --spacing-md: 2rem;
+    --spacing-lg: 4rem;
+
+    /* Transiciones y Bordes */
+    --radius-sm: 4px;
+    --radius-md: 12px;
+    --radius-arch: 140px 140px 0 0;    /* Efecto ventana en arco de la sección Talleres */
+    --transition-base: 0.3s ease;
+}

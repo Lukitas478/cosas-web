@@ -1,0 +1,45 @@
+.hero__title {
+    font-family: var(--font-serif);
+    font-size: 3.8rem;
+    color: var(--color-earth-dark);
+    margin-bottom: 0.5rem;
+}
+
+.hero__subtitle {
+    font-family: var(--font-sans);
+    font-size: 1.25rem;
+    font-weight: 400;
+    color: var(--color-earth-primary);
+}
+
+.img-profile {
+    width: 340px;
+    border-radius: var(--radius-md);
+    box-shadow: 0 12px 30px rgba(92, 67, 56, 0.15);
+    object-fit: cover;
+}
+
+/* Fondos de sección */
+.section--bg-hero {
+    background-image: linear-gradient(rgba(202, 143, 84, 0.64), rgba(244, 239, 234, 0.64)),
+                      url('../../fotos/perfuminaYcorazon2.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.section--bg-crema {
+    background-color: var(--color-cream-bg);
+}
+
+.section--bg-tierra {
+    background-color: var(--color-earth-primary);
+}
+
+.section--bg-textura {
+    background-image: linear-gradient(rgba(244, 239, 234, 0.80), rgba(244, 239, 234, 0.80)),
+                      url('../../fotos/perfuminaYcorazon.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}

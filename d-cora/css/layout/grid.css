@@ -1,0 +1,120 @@
+.container {
+    width: 100%;
+    max-width: var(--container-max-width);
+    margin: 0 auto;
+    padding: 0 var(--spacing-md);
+}
+
+.section {
+    padding: calc(var(--header-height) + 2rem) 0 var(--spacing-lg) 0;
+    width: 100%;
+}
+
+.section--fullscreen {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.section__header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-md);
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.section__title {
+    font-family: var(--font-serif);
+    font-size: 2.8rem;
+    font-weight: 600;
+    color: var(--color-earth-dark);
+    margin-bottom: 1rem;
+}
+
+.section__title--light {
+    color: var(--color-cream-light);
+    margin-bottom: 0;
+}
+
+.section__subtitle {
+    font-family: var(--font-serif);
+    font-size: 1.6rem;
+    color: var(--color-earth-primary);
+    margin: 1.5rem 0 0.5rem 0;
+}
+
+/* Layout de 2 columnas (Sobre D cora) */
+.split-layout {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-lg);
+}
+
+.split-layout__content {
+    flex: 1;
+    max-width: 620px;
+}
+
+.text-lead {
+    font-family: var(--font-serif);
+    font-size: 1.4rem;
+    font-style: italic;
+    margin-bottom: 1rem;
+}
+
+.text-body {
+    font-size: 1rem;
+    color: var(--color-earth-dark);
+    margin-bottom: 1rem;
+}
+
+/* Grilla de 3 columnas (Productos) */
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2.5rem;
+}
+
+/* Cabecera y Grilla de Talleres */
+.workshops-intro {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: var(--spacing-md);
+    align-items: center;
+    margin-bottom: var(--spacing-lg);
+}
+
+.workshops-intro__title {
+    font-family: var(--font-sans);
+    font-size: 2rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: var(--color-earth-primary);
+    line-height: 1.2;
+}
+
+.workshops-intro__desc {
+    color: var(--color-earth-dark);
+    font-size: 1.05rem;
+}
+
+.workshops-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: var(--spacing-lg);
+}
+
+@media (max-width: 768px) {
+    .split-layout,
+    .workshops-intro {
+        flex-direction: column;
+        grid-template-columns: 1fr;
+    }
+    .workshops-list {
+        grid-template-columns: 1fr;
+    }
+}

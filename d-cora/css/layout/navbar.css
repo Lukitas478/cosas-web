@@ -1,0 +1,25 @@
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: var(--header-height);
+    background-color: rgba(244, 239, 234, 0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(123, 94, 83, 0.15);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar__links {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
