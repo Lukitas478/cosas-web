@@ -2,16 +2,22 @@
     width: 100%;
     max-width: var(--container-max-width);
     margin: 0 auto;
-    padding: 0 var(--spacing-md);
+    padding: 0 var(--spacing-sm);
+}
+
+@media (min-width: 768px) {
+    .container {
+        padding: 0 var(--spacing-md);
+    }
 }
 
 .section {
-    padding: calc(var(--header-height) + 2rem) 0 var(--spacing-lg) 0;
+    padding: calc(var(--header-height) + 1.5rem) 0 var(--spacing-lg) 0;
     width: 100%;
 }
 
 .section--fullscreen {
-    min-height: 100vh;
+    min-height: calc(100vh - var(--header-height));
     display: flex;
     align-items: center;
     justify-content: center;
@@ -26,32 +32,32 @@
     gap: 1rem;
 }
 
+/* Tipografía fluida con clamp */
 .section__title {
     font-family: var(--font-serif);
-    font-size: 2.8rem;
+    font-size: clamp(2rem, 5vw, 2.8rem);
     font-weight: 600;
     color: var(--color-earth-dark);
-    margin-bottom: 1rem;
+    line-height: 1.2;
 }
 
 .section__title--light {
     color: var(--color-cream-light);
-    margin-bottom: 0;
 }
 
 .section__subtitle {
     font-family: var(--font-serif);
-    font-size: 1.6rem;
+    font-size: clamp(1.3rem, 3.5vw, 1.6rem);
     color: var(--color-earth-primary);
     margin: 1.5rem 0 0.5rem 0;
 }
 
-/* Layout de 2 columnas (Sobre D cora) */
+/* Layout partido (Sobre D cora) */
 .split-layout {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: var(--spacing-lg);
+    gap: var(--spacing-md);
 }
 
 .split-layout__content {
@@ -59,62 +65,85 @@
     max-width: 620px;
 }
 
+.split-layout__media {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    max-width: 360px;
+}
+
 .text-lead {
     font-family: var(--font-serif);
-    font-size: 1.4rem;
+    font-size: 1.25rem;
     font-style: italic;
-    margin-bottom: 1rem;
+    margin-bottom: 0.75rem;
 }
 
 .text-body {
-    font-size: 1rem;
+    font-size: 0.95rem;
     color: var(--color-earth-dark);
     margin-bottom: 1rem;
+    line-height: 1.7;
 }
 
-/* Grilla de 3 columnas (Productos) */
+/* Grilla Productos */
 .grid-3 {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 2.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 2rem;
 }
 
-/* Cabecera y Grilla de Talleres */
+/* Talleres */
 .workshops-intro {
     display: grid;
-    grid-template-columns: 1fr 1.5fr;
-    gap: var(--spacing-md);
-    align-items: center;
-    margin-bottom: var(--spacing-lg);
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-bottom: var(--spacing-md);
 }
 
 .workshops-intro__title {
     font-family: var(--font-sans);
-    font-size: 2rem;
+    font-size: clamp(1.5rem, 4vw, 2rem);
     font-weight: 600;
-    letter-spacing: 2px;
+    letter-spacing: 1.5px;
     color: var(--color-earth-primary);
     line-height: 1.2;
 }
 
 .workshops-intro__desc {
     color: var(--color-earth-dark);
-    font-size: 1.05rem;
+    font-size: 1rem;
 }
 
+.workshops-intro__btn {
+    display: inline-block;
+    margin-top: 0.8rem;
+}
+
+/* Grilla Talleres: mínimo 260px para celulares */
 .workshops-list {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
-    gap: var(--spacing-lg);
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 2rem;
 }
 
-@media (max-width: 768px) {
-    .split-layout,
+/* Ajustes para tabletas y desktop */
+@media (min-width: 768px) {
     .workshops-intro {
-        flex-direction: column;
-        grid-template-columns: 1fr;
+        grid-template-columns: 1fr 1.5fr;
+        gap: var(--spacing-md);
+        margin-bottom: var(--spacing-lg);
     }
-    .workshops-list {
-        grid-template-columns: 1fr;
+}
+
+@media (max-width: 860px) {
+    .split-layout {
+        flex-direction: column;
+        text-align: left;
+    }
+
+    .split-layout__media {
+        max-width: 100%;
+        margin-top: 1rem;
     }
 }

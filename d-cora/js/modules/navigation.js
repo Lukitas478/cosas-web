@@ -1,12 +1,21 @@
 /**
- * Módulo de navegación: gestiona el desplazamiento suave (smooth scroll)
- * utilizando delegación de eventos.
+ * Módulo de navegación responsive y desplazamiento suave.
  */
-export function initSmoothNavigation(containerSelector = '.navbar__links') {
-    const navContainer = document.querySelector(containerSelector);
-    if (!navContainer) return;
+export function initNavigation() {
+    const navToggle = document.getElementById('navToggle');
+    const navMenu = document.getElementById('navMenu');
 
-    navContainer.addEventListener('click', (event) => {
+    // Manejo del menú hamburguesa en móviles
+    if (navToggle && navMenu) {
+        navToggle.addEventListener('click', () => {
+            const isOpen = navMenu.classList.toggle('is-open');
+            navToggle.classList.toggle('is-active');
+            navToggle.setAttribute('aria-expanded', String(isOpen));
+        });
+    }
+
+    // Delegación de eventos para scroll suave
+    document.addEventListener('click', (event) => {
         const button = event.target.closest('.btn-nav[data-target]');
         if (!button) return;
 
@@ -19,6 +28,13 @@ export function initSmoothNavigation(containerSelector = '.navbar__links') {
                 behavior: 'smooth',
                 block: 'start'
             });
+
+            // Si el menú móvil estaba abierto, se cierra al clickear
+            if (navMenu && navMenu.classList.contains('is-open')) {
+                navMenu.classList.remove('is-open');
+                navToggle?.classList.remove('is-active');
+                navToggle?.setAttribute('aria-expanded', 'false');
+            }
         }
     });
 }

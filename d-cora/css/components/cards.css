@@ -1,4 +1,4 @@
-/* Tarjetas de Productos (sobre fondo marrón tierra) */
+/* Tarjetas de Productos */
 .card-product {
     display: flex;
     flex-direction: column;
@@ -9,15 +9,16 @@
     width: 100%;
     aspect-ratio: 1 / 1;
     object-fit: cover;
-    margin-bottom: 1.5rem;
+    margin-bottom: 1.25rem;
+    border-radius: var(--radius-sm);
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
 }
 
 .card-product__title {
     font-family: var(--font-serif);
-    font-size: 1.65rem;
+    font-size: 1.45rem;
     font-weight: 500;
-    margin-bottom: 0.75rem;
+    margin-bottom: 0.5rem;
 }
 
 .card-product__text {
@@ -27,16 +28,16 @@
     opacity: 0.95;
 }
 
-/* Tarjetas de Talleres (con recorte en arco como en la imagen) */
+/* Tarjetas de Talleres */
 .card-workshop {
     display: flex;
     align-items: center;
-    gap: 1.75rem;
+    gap: 1.25rem;
 }
 
 .card-workshop__arch-img {
-    width: 165px;
-    height: 220px;
+    width: 125px;
+    height: 170px;
     object-fit: cover;
     border-radius: var(--radius-arch);
     flex-shrink: 0;
@@ -45,35 +46,41 @@
 
 .card-workshop__title {
     font-family: var(--font-serif);
-    font-size: 1.75rem;
+    font-size: 1.5rem;
     font-weight: 500;
     color: var(--color-earth-primary);
-    margin-bottom: 0.25rem;
+    margin-bottom: 0.2rem;
 }
 
 .card-workshop__subtitle {
     font-family: var(--font-serif);
-    font-size: 1.2rem;
+    font-size: 1.1rem;
     font-weight: 600;
     color: var(--color-earth-dark);
-    margin-bottom: 0.4rem;
+    margin-bottom: 0.3rem;
 }
 
 .card-workshop__text {
-    font-size: 0.95rem;
+    font-size: 0.9rem;
     color: var(--color-earth-dark);
-    margin-bottom: 0.5rem;
+    margin-bottom: 0.35rem;
 }
 
 .card-workshop__note {
-    font-size: 0.85rem;
+    font-size: 0.8rem;
     font-style: italic;
     color: var(--color-earth-muted);
 }
 
-@media (max-width: 520px) {
+/* En teléfonos muy angostos se acomoda verticalmente */
+@media (max-width: 480px) {
     .card-workshop {
         flex-direction: column;
         text-align: center;
+    }
+
+    .card-workshop__arch-img {
+        width: 140px;
+        height: 190px;
     }
 }

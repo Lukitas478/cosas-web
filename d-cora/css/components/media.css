@@ -1,31 +1,39 @@
 .hero__title {
     font-family: var(--font-serif);
-    font-size: 3.8rem;
+    font-size: clamp(2.5rem, 8vw, 3.8rem);
     color: var(--color-earth-dark);
     margin-bottom: 0.5rem;
+    line-height: 1.15;
 }
 
 .hero__subtitle {
     font-family: var(--font-sans);
-    font-size: 1.25rem;
+    font-size: clamp(1rem, 3.5vw, 1.25rem);
     font-weight: 400;
     color: var(--color-earth-primary);
 }
 
 .img-profile {
-    width: 340px;
+    width: 100%;
+    max-width: 320px;
+    height: auto;
     border-radius: var(--radius-md);
     box-shadow: 0 12px 30px rgba(92, 67, 56, 0.15);
     object-fit: cover;
 }
 
-/* Fondos de sección */
 .section--bg-hero {
-    background-image: linear-gradient(rgba(202, 143, 84, 0.64), rgba(244, 239, 234, 0.64)),
-                      url('../../fotos/perfuminaYcorazon2.jpeg');
+    background-image: linear-gradient(var(--overlay-hero), var(--overlay-hero)),
+                      url('/d-cora/fotos/perfuminaYcorazon.jpeg');
     background-size: cover;
     background-position: center;
-    background-attachment: fixed;
+    background-attachment: scroll; /* Cambiado a scroll para evitar saltos en Chrome móvil */
+}
+
+@media (min-width: 769px) {
+    .section--bg-hero {
+        background-attachment: fixed;
+    }
 }
 
 .section--bg-crema {
@@ -37,9 +45,8 @@
 }
 
 .section--bg-textura {
-    background-image: linear-gradient(rgba(244, 239, 234, 0.80), rgba(244, 239, 234, 0.80)),
-                      url('../../fotos/perfuminaYcorazon.jpeg');
+    background-image: linear-gradient(var(--overlay-textura), var(--overlay-textura)),
+                      url('/d-cora/fotos/perfYcora_angulo.jpeg');
     background-size: cover;
     background-position: center;
-    background-attachment: fixed;
 }

@@ -4,29 +4,42 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>D cora by Pau ®</title>
-    <!-- Tipografías de Google Fonts acordes al diseño de referencia -->
+    <!-- Tipografías de Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <!-- Único archivo CSS importado -->
-    <link rel="stylesheet" href="./css/main.css">
     
-
+    <!-- Archivo maestro de estilos -->
+    <link rel="stylesheet" href="./css/main.css">
 </head>
 <body>
 
     <!-- Barra de navegación superior -->
     <header class="header">
         <nav class="container navbar" aria-label="Navegación principal">
-            <div class="navbar__links">
-                <button class="btn-nav" data-target="seccion_sobreDcora">Sobre D cora</button>
-                <button class="btn-nav" data-target="seccion_productos">Ya veremos niñita</button>
-                <button class="btn-nav" data-target="seccion_talleres">Talleres</button>
-                <button class="btn-nav" data-target="seccion_showroom">Showroom</button>
-                <button class="btn-nav" data-target="seccion_testimonios">Testimonios</button>
+            <span class="navbar__brand">D cora</span>
+
+            <!-- Botón Hamburguesa (solo visible en pantallas chicas) -->
+            <button class="navbar__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+                <span class="navbar__toggle-bar"></span>
+                <span class="navbar__toggle-bar"></span>
+                <span class="navbar__toggle-bar"></span>
+            </button>
+
+            <!-- Menú colapsable en móviles -->
+            <div class="navbar__menu" id="navMenu">
+                <div class="navbar__links">
+                    <button class="btn-nav" data-target="seccion_sobreDcora">Sobre D cora</button>
+                    <button class="btn-nav" data-target="seccion_productos">Productos</button>
+                    <button class="btn-nav" data-target="seccion_talleres">Talleres</button>
+                    <button class="btn-nav" data-target="seccion_showroom">Showroom</button>
+                    <button class="btn-nav" data-target="seccion_testimonios">Testimonios</button>
+                </div>
+                <div class="navbar__actions">
+                    <a href="https://wa.me/c/5491162119331" target="_blank" rel="noopener noreferrer" class="btn btn--outline">Contacto</a>
+                    <a href="https://decora.empretienda.com.ar/" target="_blank" rel="noopener noreferrer" class="btn btn--outline">Tienda online</a>
+                </div>
             </div>
-            <a href="https://wa.me/c/5491162119331" target="_blank" rel="noopener noreferrer" class="btn btn--outline">Contacto</a>
-            <a href="https://decora.empretienda.com.ar/" target="_blank" rel="noopener noreferrer" class="btn btn--outline">Tienda online</a>
         </nav>
     </header>
 
@@ -40,7 +53,7 @@
         </section>
 
         <!-- Sección 2: Sobre D cora -->
-        <section id="seccion_sobreDcora" class="section section--fullscreen section--bg-crema">
+        <section id="seccion_sobreDcora" class="section section--bg-crema">
             <div class="container split-layout">
                 <div class="split-layout__content">
                     <h2 class="section__title">Sobre D cora</h2>
@@ -56,34 +69,34 @@
                 </div>
 
                 <div class="split-layout__media">
-                    <img class="img-profile" src="../fotos/paula.jpeg" alt="Paula en el taller de D cora">
+                    <img class="img-profile" src="./fotos/paula.jpeg" alt="Paula en el taller de D cora">
                 </div>
             </div>
         </section>
 
-        <!-- Sección 3: Productos (Fondo Marrón Tierra según referencia) -->
-        <section id="seccion_productos" class="section section--fullscreen section--bg-tierra">
+        <!-- Sección 3: Productos -->
+        <section id="seccion_productos" class="section section--bg-tierra">
             <div class="container">
                 <div class="section__header-row">
-                    <h2 class="section__title section__title--light">ya veremos niñita</h2>
+                    <h2 class="section__title section__title--light">Productos</h2>
                     <a href="https://decora.empretienda.com.ar/" target="_blank" rel="noopener noreferrer" class="btn btn--light">Tienda online</a>
                 </div>
 
                 <div class="grid-3">
                     <article class="card-product">
-                        <img src="../fotos/perfuminaYcorazon.jpeg" alt="Aromas y detalles" class="card-product__img">
+                        <img src="./fotos/perfuminaYcorazon.jpeg" alt="Aromas y detalles" class="card-product__img">
                         <h3 class="card-product__title">Aromas & detalles</h3>
                         <p class="card-product__text">Pequeños detalles para regalar o darle un nuevo aire a lo cotidiano de tu hogar.</p>
                     </article>
 
                     <article class="card-product">
-                        <img src="../fotos/bordado.jpeg" alt="Productos y bordados personalizados" class="card-product__img">
+                        <img src="./fotos/bordado.jpeg" alt="Productos y bordados personalizados" class="card-product__img">
                         <h3 class="card-product__title">Productos & Bordados personalizados</h3>
                         <p class="card-product__text">Hecho a pedido. Bordados y textiles personalizados, pensados para vos, para tu negocio o regalar.</p>
                     </article>
 
                     <article class="card-product">
-                        <img src="../fotos/corazon_zoom.jpeg" alt="Textiles para tu espacio" class="card-product__img">
+                        <img src="./fotos/corazon_zoom.jpeg" alt="Textiles para tu espacio" class="card-product__img">
                         <h3 class="card-product__title">Textiles que dan vida a tu espacio</h3>
                         <p class="card-product__text">Piezas pensadas para sumar calidez y hacer más lindo lo cotidiano.</p>
                     </article>
@@ -91,21 +104,21 @@
             </div>
         </section>
 
-        <!-- Sección 4: Talleres y Experiencias (Textura clara e imágenes en arco) -->
-        <section id="seccion_talleres" class="section section--fullscreen section--bg-textura">
+        <!-- Sección 4: Talleres y Experiencias -->
+        <section id="seccion_talleres" class="section section--bg-textura">
             <div class="container">
                 <div class="workshops-intro">
                     <h2 class="workshops-intro__title">TALLERES Y<br>EXPERIENCIAS</h2>
-                    <p class="workshops-intro__desc">
-                        Un espacio para aprender, crear y compartir.<br>
-                        Talleres de bordado y costura, encuentros creativos y propuestas para grupos y eventos.
-                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSeOlwA3tNqjm_8bY1yZ2ehq8R5-vPqTOuLdoeTFA-Xjn7mw6Q/viewform" target="_blank" rel="noopener noreferrer" class="btn-nav">Quiero recibir info</a>
-                    </p>
+                    <div class="workshops-intro__desc">
+                        <p>Un espacio para aprender, crear y compartir.</p>
+                        <p>Talleres de bordado y costura, encuentros creativos y propuestas para grupos y eventos.</p>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSeOlwA3tNqjm_8bY1yZ2ehq8R5-vPqTOuLdoeTFA-Xjn7mw6Q/viewform" target="_blank" rel="noopener noreferrer" class="btn btn--outline workshops-intro__btn">Quiero recibir info</a>
+                    </div>
                 </div>
 
                 <div class="workshops-list">
                     <article class="card-workshop">
-                        <img src="../fotos/almohadones.jpeg" alt="Taller de Costura" class="card-workshop__arch-img">
+                        <img src="./fotos/almohadones.jpeg" alt="Taller de Costura" class="card-workshop__arch-img">
                         <div class="card-workshop__info">
                             <h3 class="card-workshop__title">COSTURA</h3>
                             <h4 class="card-workshop__subtitle">Jornadas de costura</h4>
@@ -115,7 +128,7 @@
                     </article>
 
                     <article class="card-workshop">
-                        <img src="../fotos/bordado_cata.jpeg" alt="Taller de Bordado" class="card-workshop__arch-img">
+                        <img src="./fotos/bordado_cata.jpeg" alt="Taller de Bordado" class="card-workshop__arch-img">
                         <div class="card-workshop__info">
                             <h3 class="card-workshop__title">BORDADO</h3>
                             <h4 class="card-workshop__subtitle">Talleres de bordado</h4>
@@ -124,30 +137,27 @@
                     </article>
 
                     <article class="card-workshop">
-                        <img src="../fotos/bordado_cata.jpeg" alt="Taller de Bordado" class="card-workshop__arch-img">
+                        <img src="./fotos/bordado_cata.jpeg" alt="Taller de Eventos" class="card-workshop__arch-img">
                         <div class="card-workshop__info">
                             <h3 class="card-workshop__title">EVENTOS</h3>
-                            <h4 class="card-workshop__subtitle">Eventos jaja</h4>
-                            <p class="card-workshop__text">Aprendé desde cero, practicá nuevas puntadas y creá tus propios diseños textiles.</p>
+                            <h4 class="card-workshop__subtitle">Propuestas a medida</h4>
+                            <p class="card-workshop__text">Encuentros grupales especiales pensados para compartir y disfrutar creando juntos.</p>
                         </div>
                     </article>
 
                     <article class="card-workshop">
-                        <img src="../fotos/bordado_cata.jpeg" alt="Taller de Bordado" class="card-workshop__arch-img">
+                        <img src="./fotos/bordado_cata.jpeg" alt="Taller Creativo" class="card-workshop__arch-img">
                         <div class="card-workshop__info">
-                            <h3 class="card-workshop__title">ALGO</h3>
-                            <h4 class="card-workshop__subtitle">algo ira aca</h4>
-                            <p class="card-workshop__text">Aprendé desde cero, practicá nuevas puntadas y creá tus propios diseños textiles.</p>
+                            <h3 class="card-workshop__title">CREATIVIDAD</h3>
+                            <h4 class="card-workshop__subtitle">Nuevas técnicas</h4>
+                            <p class="card-workshop__text">Espacios periódicos para experimentar con distintos materiales y texturas.</p>
                         </div>
                     </article>
                 </div>
-                    
             </div>
-            
         </section>
     </main>
 
-    <!-- Uso de ES Modules nativos -->
-    <script type="module" src="../js/main.js"></script>
+    <script type="module" src="./js/main.js"></script>
 </body>
 </html>
