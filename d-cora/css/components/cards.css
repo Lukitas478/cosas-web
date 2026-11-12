@@ -28,25 +28,35 @@
     opacity: 0.95;
 }
 
-/* Tarjetas de Talleres */
+/* ==========================================================================
+   TARJETAS DE TALLERES
+   - Móvil (por defecto): imagen a la izquierda y texto al lado
+   - PC / Desktop (>= 769px): imagen arriba en arco y texto debajo
+   ========================================================================== */
 .card-workshop {
     display: flex;
+    flex-direction: row;          /* En móvil: lado a lado */
     align-items: center;
     gap: 1.25rem;
+    text-align: left;
 }
 
 .card-workshop__arch-img {
-    width: 125px;
-    height: 170px;
+    width: 115px;
+    height: 155px;
     object-fit: cover;
     border-radius: var(--radius-arch);
     flex-shrink: 0;
     box-shadow: 0 6px 18px rgba(92, 67, 56, 0.12);
 }
 
+.card-workshop__info {
+    flex: 1;
+}
+
 .card-workshop__title {
     font-family: var(--font-serif);
-    font-size: 1.5rem;
+    font-size: 1.45rem;
     font-weight: 500;
     color: var(--color-earth-primary);
     margin-bottom: 0.2rem;
@@ -72,15 +82,21 @@
     color: var(--color-earth-muted);
 }
 
-/* En teléfonos muy angostos se acomoda verticalmente */
-@media (max-width: 480px) {
+/* Vista Web en PC: imagen arriba y texto debajo */
+@media (min-width: 769px) {
     .card-workshop {
-        flex-direction: column;
+        flex-direction: column;   /* En PC: apilado verticalmente */
+        align-items: center;
         text-align: center;
     }
 
     .card-workshop__arch-img {
-        width: 140px;
-        height: 190px;
+        width: 180px;
+        height: 230px;
+        margin-bottom: 0.75rem;
+    }
+
+    .card-workshop__title {
+        font-size: 1.65rem;
     }
 }

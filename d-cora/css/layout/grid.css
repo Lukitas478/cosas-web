@@ -120,19 +120,19 @@
     margin-top: 0.8rem;
 }
 
-/* Grilla Talleres: mínimo 260px para celulares */
+/* Grilla Talleres */
 .workshops-list {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 2rem;
+    grid-template-columns: 1fr;   /* 1 tarjeta por fila en celular */
+    gap: 1.75rem;
 }
 
-/* Ajustes para tabletas y desktop */
-@media (min-width: 768px) {
-    .workshops-intro {
-        grid-template-columns: 1fr 1.5fr;
-        gap: var(--spacing-md);
-        margin-bottom: var(--spacing-lg);
+@media (min-width: 769px) {
+    .workshops-list {
+        /* En PC acomoda las tarjetas verticalmente una al lado de otra */
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 2.25rem;
+        align-items: start;
     }
 }
 
