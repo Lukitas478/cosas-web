@@ -3,7 +3,7 @@
     border: none;
     cursor: pointer;
     font-family: var(--font-sans);
-    font-size: 0.95rem;
+    font-size: 0.90rem;
     font-weight: 500;
     padding: 0.6rem 1.2rem;
     color: var(--color-earth-dark);
@@ -19,8 +19,8 @@
 
 .btn {
     display: inline-block;
-    padding: 0.6rem 1.5rem;
-    font-size: 0.95rem;
+    padding: 0.6rem 1.2rem;
+    font-size: 0.90rem;
     font-weight: 500;
     border-radius: var(--radius-sm);
     text-decoration: none;
