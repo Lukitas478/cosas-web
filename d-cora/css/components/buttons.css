@@ -49,3 +49,52 @@
     background-color: var(--color-cream-light);
     color: var(--color-earth-primary);
 }
+
+/* ==========================================================================
+   ENLACES DE REDES SOCIALES (HERO)
+   ========================================================================== */
+.social-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+}
+
+.social-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    text-decoration: none;
+    font-family: var(--font-sans);
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--color-earth-dark);
+    transition: color var(--transition-base), transform var(--transition-base);
+}
+
+.social-link__icon {
+    width: 20px;
+    height: 20px;
+    color: var(--color-earth-primary);
+    flex-shrink: 0;
+    transition: transform var(--transition-base), color var(--transition-base);
+}
+
+.social-link:hover {
+    color: var(--color-earth-primary);
+    transform: translateX(4px);
+}
+
+.social-link:hover .social-link__icon {
+    color: var(--color-earth-dark);
+    transform: scale(1.1);
+}
+
+/* En PC se apilan en columna vertical al costado derecho */
+@media (min-width: 769px) {
+    .social-list {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.1rem;
+    }
+}
