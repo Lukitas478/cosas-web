@@ -1,4 +1,6 @@
-/* Tarjetas de Productos */
+/* ==========================================================================
+   TARJETAS DE PRODUCTOS
+   ========================================================================== */
 .card-product {
     display: flex;
     flex-direction: column;
@@ -6,7 +8,7 @@
 }
 
 .card-product__img {
-    width: 100%;
+    width: 60%;
     aspect-ratio: 20 / 24;
     object-fit: cover;
     margin-bottom: 1.25rem;
@@ -14,15 +16,26 @@
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
 }
 
-/* Contenedor en 2 columnas (2 arriba, 2 abajo) */
+@media (min-width: 769px) {
+    .card-product__img {
+        width: 100%;
+        
+    }
+}
+
+/* ==========================================================================
+   TESTIMONIOS / RESEÑAS
+   - Móvil (por defecto): 1 columna centrada
+   - PC / Desktop (>= 769px): grilla de 2 columnas (2x2)
+   ========================================================================== */
 .testimonials-container {
     display: grid;
-    grid-template-columns: repeat(2, minmax(260px, 340px));
+    grid-template-columns: 1fr;
     justify-content: center;
-    align-items: center; /* Centra verticalmente cada reseña en su fila */
-    gap: 2.25rem 2.5rem; /* Espacio vertical y horizontal */
+    align-items: center;
+    gap: 1.75rem;
     padding: 2rem 1rem;
-    max-width: 800px;
+    max-width: 340px;
     margin: 0 auto;
 }
 
@@ -41,7 +54,7 @@
     cursor: pointer;
 }
 
-/* Rotaciones cruzadas para que se vea orgánico en formato 2x2 */
+/* Rotaciones cruzadas para que se vea orgánico */
 .card-product__img__reseña:nth-child(1) {
     transform: rotate(-1.8deg) translateY(-4px);
 }
@@ -65,12 +78,11 @@
     z-index: 10;
 }
 
-/* En celulares (pantallas chicas) pasa a 1 columna para que se lean bien */
-@media (max-width: 640px) {
+@media (min-width: 769px) {
     .testimonials-container {
-        grid-template-columns: 1fr;
-        max-width: 340px;
-        gap: 1.75rem;
+        grid-template-columns: repeat(2, minmax(260px, 340px));
+        max-width: 800px;
+        gap: 2.25rem 2.5rem;
     }
 }
 
@@ -81,7 +93,7 @@
    ========================================================================== */
 .card-workshop {
     display: flex;
-    flex-direction: row;          /* En móvil: lado a lado */
+    flex-direction: row;
     align-items: center;
     gap: 1.25rem;
     text-align: left;
@@ -128,10 +140,9 @@
     color: var(--color-earth-muted);
 }
 
-/* Vista Web en PC: imagen arriba y texto debajo */
 @media (min-width: 769px) {
     .card-workshop {
-        flex-direction: column;   /* En PC: apilado verticalmente */
+        flex-direction: column;
         align-items: center;
         text-align: center;
     }
