@@ -39,8 +39,8 @@
 }
 
 .img-profile {
-    width: 200%;
-    max-width: 600px;
+    width: 100%;
+    max-width: 400px;
     height: 300px;
     border-radius: var(--radius-md);
     box-shadow: 0 12px 30px rgba(92, 67, 56, 0.15);
