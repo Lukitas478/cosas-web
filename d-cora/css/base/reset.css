@@ -32,3 +32,11 @@ img {
     /* Opcional: si querés darle un leve realce de tamaño respecto al texto común */
     font-size: 0.94em; 
 }
+
+.brand-highlight-talleres {
+    font-family: var(--font-brand);
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    /* Opcional: si querés darle un leve realce de tamaño respecto al texto común */
+    font-size: 1.35em; 
+}
